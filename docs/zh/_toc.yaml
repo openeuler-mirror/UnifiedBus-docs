@@ -82,7 +82,7 @@ sections:
               - label: 命令行说明
                 href: https://atomgit.com/openeuler/ubs-engine/blob/master/docs/zh/ubse_cli_user_guide.md
               - label: 配置说明
-                href: https://atomgit.com/openeuler/ubs-engine/blob/master/docs/zh/ubse_configration_instructions.md
+                href: https://atomgit.com/openeuler/ubs-engine/blob/master/docs/zh/ubse_configuration_instructions.md
               - label: 安全说明
                 href: https://atomgit.com/openeuler/ubs-engine/blob/master/docs/zh/ubse_security_description.md
           - label: 使用 UBS Memory
