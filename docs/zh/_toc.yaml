@@ -39,8 +39,7 @@ sections:
                 href: https://atomgit.com/openeuler/ubs-virt/blob/openEuler-24.03-LTS-SP3/ubs-virt-enpu/README.md
                 md_path: ./ubs-virt/ubs-virt-enpu/README.md
           - label : UBS Atomic
-            href: https://atomgit.com/openeuler/ubs-atomic/blob/master/doc/installation_deployment.md
-            md_path: ./ubs-atomic/doc/installation_deployment.md                              
+            href: https://atomgit.com/openeuler/ubs-atomic/blob/master/docs/zh/ubs_atomic_installation_deployment.md                           
   - label: 使用
     sections:
       - label: UB OS Component
@@ -148,9 +147,8 @@ sections:
           - label: 使用 UBS Atomic
             sections:
               - label: 接口说明
-                href: https://atomgit.com/openeuler/ubs-atomic/blob/master/doc/api_description.md
-                md_path: ./ubs-atomic/doc/api_description.md
+                href: https://atomgit.com/openeuler/ubs-atomic/blob/master/docs/zh/ubs_atomic_api_description.md
               - label: 安全说明
-                href: https://atomgit.com/openeuler/ubs-atomic/blob/master/doc/security_instructions.md
+                href: https://atomgit.com/openeuler/ubs-atomic/blob/master/docs/zh/ubs_atomic_security_instructions.md
               - label: 配置说明
-                href: https://atomgit.com/openeuler/ubs-atomic/blob/master/doc/configuration_instructions.md
+                href: https://atomgit.com/openeuler/ubs-atomic/blob/master/docs/zh/ubs_atomic_configuration_instructions.md
