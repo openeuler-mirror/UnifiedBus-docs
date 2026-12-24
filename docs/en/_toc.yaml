@@ -27,7 +27,7 @@ sections:
               - label: UBS IO MemStore
                 href: https://gitcode.com/openeuler/ubs-io/blob/master/docs/ubsio-memstore/zh/memstore_deployment_guide.md
           - label : UBTurbo
-            href: https://atomgit.com/openeuler/ubturbo/blob/master/docs/ubturbo_installation.md
+            href: https://atomgit.com/openeuler/ubturbo/blob/master/docs/zh/ubturbo_installation.md
           - label: UBS Virt
             sections:
               - label: virt-awaresched
@@ -123,11 +123,11 @@ sections:
           - label: Using UBTurbo
             sections:
               - label: API Reference
-                href: https://atomgit.com/openeuler/ubturbo/blob/master/docs/ubturbo_api_reference.md
+                href: https://atomgit.com/openeuler/ubturbo/blob/master/docs/zh/ubturbo_api_reference.md
               - label: Security Guide
-                href: https://atomgit.com/openeuler/ubturbo/blob/master/docs/ubturbo_security_description.md
+                href: https://atomgit.com/openeuler/ubturbo/blob/master/docs/zh/ubturbo_security_description.md
               - label: Configuration Guide
-                href: https://atomgit.com/openeuler/ubturbo/blob/master/docs/ubturbo_configuration.md   
+                href: https://atomgit.com/openeuler/ubturbo/blob/master/docs/zh/ubturbo_configuration.md   
           - label: Using UBS Virt
             sections:
               - label: Using virt-awaresched
